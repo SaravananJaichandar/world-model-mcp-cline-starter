@@ -1,0 +1,14 @@
+Before proposing any edit to a file under `app/`, first call the
+`get_constraints` MCP tool with that file's path and `query_fact`
+with `evidence_path` set to that file. Apply any returned constraints
+and bug_fix reflections in the proposed edit.
+
+Skip the check only if the user explicitly asks you to.
+
+Files under `tests/` may use narrow-except patterns without tripping
+the `no-bare-except` constraint; run the check but do not treat
+narrow-except in tests as a violation.
+
+When you complete a task that captures a new constraint, use the
+`record_correction` or `record_decision` MCP tools so the memory graph
+retains what was learned. Do not silently fix and move on.

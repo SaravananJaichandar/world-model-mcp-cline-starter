@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
+.claude/world-model/
+.cline/logs/
+.pytest_cache/
+starter.db
+dist/
+build/
+*.egg-info/
